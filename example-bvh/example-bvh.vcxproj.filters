@@ -16,13 +16,13 @@
 			<UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons">
-			<UniqueIdentifier>{CA9B8CFC--F37-B-41-5C-9-0A7-5DE3FE425FC5}</UniqueIdentifier>
+			<UniqueIdentifier>{E5E55B77--7F4-6-46-CD-A-5D3-0ABABF70E16A}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxBvh">
-			<UniqueIdentifier>{4312E445--B19-8-4A-3F-A-6D0-DC02A7B29376}</UniqueIdentifier>
+			<UniqueIdentifier>{F9AFC90B--448-9-45-1C-B-981-0C7EC6E7FCF0}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxBvh\src">
-			<UniqueIdentifier>{BE76B6D7--92F-B-47-14-B-C26-76D5683708CE}</UniqueIdentifier>
+			<UniqueIdentifier>{5C8C6B28--FA9-D-4D-AC-9-39E-838939DFBCF6}</UniqueIdentifier>
 		</Filter>
 	</ItemGroup>
 	<ItemGroup>
