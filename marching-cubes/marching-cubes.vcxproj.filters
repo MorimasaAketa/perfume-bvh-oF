@@ -25,28 +25,28 @@
 			<UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons">
-			<UniqueIdentifier>{2BF494BB--ACC-B-4A-70-9-4DB-DAE83D079651}</UniqueIdentifier>
+			<UniqueIdentifier>{F43731E7--6F3-7-40-E6-9-DF0-54F700A76D93}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxBvh">
-			<UniqueIdentifier>{8C21FF73--82C-8-41-16-B-06E-DD76155277BA}</UniqueIdentifier>
+			<UniqueIdentifier>{15328521--BD6-4-49-B6-8-64D-17066F9C185A}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxBvh\src">
-			<UniqueIdentifier>{10C932FA--B37-4-41-02-9-EB5-DE831B749428}</UniqueIdentifier>
+			<UniqueIdentifier>{097939D2--0AB-6-47-E5-8-C65-CA8A3B4329D2}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxMarchingCubes">
-			<UniqueIdentifier>{0653BE8B--6A7-A-4F-BD-B-842-470B865BF388}</UniqueIdentifier>
+			<UniqueIdentifier>{792FA943--CD3-1-4B-83-9-B4A-78EC7CB68F26}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxMarchingCubes\src">
-			<UniqueIdentifier>{1B0ABA2C--6A7-6-45-6F-A-678-96703E24AA9B}</UniqueIdentifier>
+			<UniqueIdentifier>{9DE8B930--73F-8-4B-79-9-B7E-4149E50F82A0}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxSTL">
-			<UniqueIdentifier>{15BF9AF1--BB9-B-46-37-8-B92-140FE790915A}</UniqueIdentifier>
+			<UniqueIdentifier>{A2F834DF--DDE-0-47-05-A-48C-B4FC6EBE955B}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxSTL\src">
-			<UniqueIdentifier>{0D9B2507--420-2-42-4D-8-023-B9643FC565E0}</UniqueIdentifier>
+			<UniqueIdentifier>{6566B935--D63-5-43-E7-B-C4E-40E169EA2423}</UniqueIdentifier>
 		</Filter>
 		<Filter Include="addons\ofxSTL\src\utils">
-			<UniqueIdentifier>{1D371733--7AF-4-4F-A4-8-1BF-7D16761C64FB}</UniqueIdentifier>
+			<UniqueIdentifier>{F2504BFD--44C-6-40-0D-9-DEF-F721B7D3872D}</UniqueIdentifier>
 		</Filter>
 	</ItemGroup>
 	<ItemGroup>
