@@ -3,7 +3,7 @@ perfume-bvh-oF
 
 This is a Perfume-dev #001's fork.
 
-I updated project settings and modified some code for 0.12.1 in XCode 14.3 and macOS 13.4, or in Windows 11 and Visual Studio 2022.	
+I updated project settings and modified some code for 0.12.1 in XCode 26 and macOS 27.2.1, or in Windows 11 and Visual Studio 2022.	
 
 As all projects contains VS2022 project setting files, you can build and run on windows immediately.
 
