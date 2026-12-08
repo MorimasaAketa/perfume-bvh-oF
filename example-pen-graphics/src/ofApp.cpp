@@ -216,7 +216,6 @@ void ofApp::setup()
 
 	ofBackground(255);
 	
-	bvh.resize(3);
 	
 	// You have to get motion and sound data from http://www.perfume-global.com
 	

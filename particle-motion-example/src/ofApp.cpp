@@ -1,4 +1,5 @@
 #include "ofApp.h"
+#include <array>
 
 class Particle
 {
@@ -220,7 +221,7 @@ const float trackDuration = 64.28;
 
 const size_t NUM_ACTOR = 3;
 vector<ParticleShape> particle_shapes;
-vector<ofxBvh> bvh;
+std::array<ofxBvh, NUM_ACTOR> bvh;
 
 
 ofVec3f center;
@@ -233,7 +234,6 @@ void ofApp::setup()
 	
 	ofBackground(0);
 	
-	bvh.resize(NUM_ACTOR);
 	particle_shapes.resize(NUM_ACTOR);
 	
 	// You have to get motion and sound data from http://www.perfume-global.com

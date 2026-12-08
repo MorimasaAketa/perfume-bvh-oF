@@ -7,7 +7,6 @@ void ofApp::setup(){
 	
 	ofBackground(0); //背景を真っ黒に設定
 	
-	bvh.resize(3); //ofxBvhのベクター型bvhの個数を3に設定する
 	
 	// setup bvh
 	bvh[0].load("A_test.bvh"); // bvhの0番目にA_test.bvhを読み込む

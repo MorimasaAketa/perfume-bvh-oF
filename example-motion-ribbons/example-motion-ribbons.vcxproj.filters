@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemGroup>
+		<ClCompile Include="src\ofApp.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="src\main.cpp">
+			<Filter>src</Filter>
+		</ClCompile>
+		<ClCompile Include="..\ofxBvh\src\ofxBvh.cpp">
+			<Filter>local_addons\ofxBvh\src</Filter>
+		</ClCompile>
+	</ItemGroup>
+	<ItemGroup>
+		<Filter Include="src">
+			<UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="local_addons">
+			<UniqueIdentifier>{26FC8D1E--677-2-4A-C3-9-333-82DDE146C35F}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="local_addons\ofxBvh">
+			<UniqueIdentifier>{E4E29750--949-1-4D-56-A-BC0-149309906701}</UniqueIdentifier>
+		</Filter>
+		<Filter Include="local_addons\ofxBvh\src">
+			<UniqueIdentifier>{F728F47C--7F9-D-44-9E-9-071-EC56930E0396}</UniqueIdentifier>
+		</Filter>
+	</ItemGroup>
+	<ItemGroup>
+		<ClInclude Include="src\ofApp.h">
+			<Filter>src</Filter>
+		</ClInclude>
+		<ClInclude Include="..\ofxBvh\src\ofxBvh.h">
+			<Filter>local_addons\ofxBvh\src</Filter>
+		</ClInclude>
+	</ItemGroup>
+	<ItemGroup>
+		<ResourceCompile Include="icon.rc" />
+	</ItemGroup>
+</Project>

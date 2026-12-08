@@ -68,7 +68,6 @@ void ofApp::setup()
 	play_rate = play_rate_t = 1; // play_rate, play_rateを1に
 	rotate = 0; // rotateを0に
 
-	bvh.resize(3); //ofxBvhのベクター型bvhの個数を3に設定する
 	
 	// You have to get motion and sound data from http://www.perfume-global.com
 	

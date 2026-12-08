@@ -2,6 +2,7 @@
 
 #include "ofMain.h"
 #include "ofxBvh.h"
+#include <array>
 
 class ofApp : public ofBaseApp{
 
@@ -21,7 +22,7 @@ class ofApp : public ofBaseApp{
 	void gotMessage(ofMessage msg);
 	
 	ofSoundPlayer track;
-	vector<ofxBvh> bvh;
+	std::array<ofxBvh, 3> bvh;
 	
 	ofCamera cam;
 	ofLight light;

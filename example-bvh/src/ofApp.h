@@ -1,5 +1,6 @@
 ﻿#pragma once
 
+#include <array>
 #include "ofMain.h"
 #include "ofxBvh.h" // アドオン、ofxBvhを使用する
 
@@ -20,7 +21,7 @@ class ofApp : public ofBaseApp{
 	void dragEvent(ofDragInfo dragInfo);
 	void gotMessage(ofMessage msg);
 	
-	vector<ofxBvh> bvh; // ofxBvhのベクター型bvhを宣言する。
+	std::array<ofxBvh,3> bvh; // ofxBvhの配列を宣言する。
 	ofEasyCam cam; // 3D視点を簡単に切り替えるためのofEasyCamクラスのオブジェクトcam
 	
 };
